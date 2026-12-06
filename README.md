@@ -102,7 +102,7 @@ ws://127.0.0.1:8080/onebot/v11/ws
 | [网页管理面板](https://github.com/FlyingPig278/nonebot-plugin-xducraft-admin) | 浏览器管理界面，内置前端文件，运行无需 Node.js |
 | [MC 服务器状态](https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-status) | 服务器状态探测与卡片渲染，群命令 `/mcs` |
 | [MC 更新推送](https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-update) | Minecraft 版本更新检测与推送 |
-| [B 站订阅](https://github.com/FlyingPig278/nonebot-plugin-xducraft-bilibili) | 按群订阅 UP 主的新视频，推送原版样式卡片和链接 |
+| [B 站订阅](https://github.com/FlyingPig278/nonebot-plugin-xducraft-bilibili) | 按群订阅 UP 主的投稿和直播，推送视频卡片或开播链接 |
 | [猪猪图库与推送](https://github.com/FlyingPig278/nonebot-plugin-xducraft-pig-bot) | PigHub 图库查询与定时推送 |
 | [表情回应](https://github.com/FlyingPig278/nonebot-plugin-xducraft-happy-bot) | 被艾特或回复时贴附表情回应 |
 | [群聊词云](https://github.com/FlyingPig278/nonebot-plugin-xducraft-wordcloud) | 群聊消息分词与每日词云图片生成 |
