@@ -3,7 +3,7 @@ nb-cli~=1.4.2
 nonebot2[fastapi]~=2.4.3
 -r requirements-test.txt
 -e ../nonebot-plugin-xducraft-core[onebot,dev]
--e ../nonebot-plugin-xducraft-happy-bot[dev]
+-e ../nonebot-plugin-xducraft-reaction[dev]
 -e ../nonebot-plugin-xducraft-auto-friend[dev]
 -e ../nonebot-plugin-xducraft-keyword[dev]
 -e ../nonebot-plugin-xducraft-pig-bot[dev]

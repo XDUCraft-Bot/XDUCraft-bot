@@ -1,4 +1,4 @@
-"""Host-level contract between separately installed Admin, Core and Pig packages."""
+"""Host-level contract between separately installed Admin, Core and business plugins."""
 from types import SimpleNamespace
 
 import httpx
@@ -77,3 +77,29 @@ async def test_panel_changes_reach_business_reader_and_respect_global_stop(
         assert stopped["config"]["enabled"] is True
         assert stopped["meta"]["effective"] is False
         assert pig_data_manager.get_max_forward_results(10001) == 9
+
+
+@pytest.mark.asyncio
+async def test_reaction_library_and_group_commands_remain_independent(isolated_feature_gate):
+    plugin = nonebot.load_plugin("xducraft_reaction")
+    assert plugin is not None
+    from xducraft_reaction.configuration import settings
+    from xducraft_reaction import data_manager
+
+    service = AdminService(
+        lambda: discover_catalog([plugin]), isolated_feature_gate,
+        SimpleNamespace(), lambda: {},
+    )
+    library = service.get_config("reaction")
+    row = {"emoji_id": "14", "keywords": ["微笑", "笑"]}
+    await service.put_config("reaction", None, {"emojis": [row]}, library["revision"])
+    group = service.get_config("reaction", 10001)
+    await service.put_config("reaction", 10001, {
+        **group["config"], "manage_commands": False, "permission": "all", "recall": True,
+    }, group["revision"])
+    selected = settings(10001)
+    assert not selected.manage_commands and selected.basic_commands and selected.query_commands
+    assert selected.permission == "all" and selected.recall
+    assert settings(10002).manage_commands and not settings(10002).recall
+    assert data_manager.library.load()["emojis"] == [row]
+    assert service.get_config("reaction")["config"] == {"emojis": [row]}

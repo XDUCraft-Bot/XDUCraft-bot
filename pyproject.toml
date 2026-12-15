@@ -11,7 +11,7 @@ adapters = [
 ]
 plugins = [
     "xducraft_config",
-    "xducraft_happy_bot",
+    "xducraft_reaction",
     "xducraft_auto_friend",
     "xducraft_keyword",
     "xducraft_pig_bot",
