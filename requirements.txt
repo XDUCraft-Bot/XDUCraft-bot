@@ -1,16 +1,16 @@
 # Plugin source revisions are fixed; third-party dependencies use compatible ranges.
-nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-core.git@06e8cd191be4d3a292f3efd5a0354935f243c2f6
-nonebot-plugin-xducraft-reaction @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-reaction.git@1bf9700c3adea56586832c9b32a78f6862129472
-nonebot-plugin-xducraft-auto-friend @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-auto-friend.git@7570aec18db05702466c543b135d56fb7e15a79f
-nonebot-plugin-xducraft-keyword @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-keyword.git@aea8aafc7b1e1bc3e0c07a5e2f6521b3b7d4e750
-nonebot-plugin-xducraft-pig-bot @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-pig-bot.git@126b2ef5c9055b975bf54c5bdc20ae842d36fb0e
-nonebot-plugin-xducraft-mc-update @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-update.git@8be88f3f8e22a1ccf753ecc8f282b033372ecbf7
-nonebot-plugin-xducraft-bilibili @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-bilibili.git@092f871e211db70b90ca2d3b4987faf7cf8b8698
-nonebot-plugin-xducraft-invite @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-invite.git@6f8645224ac7b2f05866249910479992b387c82e
-nonebot-plugin-xducraft-anti-recall @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-anti-recall.git@a50fba94fe294b26621ee8a134d8f2dfd579fb1b
-nonebot-plugin-xducraft-wordcloud @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-wordcloud.git@d5fbc169a414a9aca1e63ed711008cbc39a90bf8
-nonebot-plugin-xducraft-mc-status @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-status.git@f8654908344e647750c36a648ac2a13b4ff83af0
-nonebot-plugin-xducraft-features @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-features.git@c1521dc8120b0db24e55757c23d739b42c7d1b0e
-nonebot-plugin-xducraft-admin @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-admin.git@c4bb68ee222d21df3a2ca1b4125382185896f48f
+nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core.git@06e8cd191be4d3a292f3efd5a0354935f243c2f6
+nonebot-plugin-xducraft-reaction @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-reaction.git@1bf9700c3adea56586832c9b32a78f6862129472
+nonebot-plugin-xducraft-auto-friend @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-auto-friend.git@7570aec18db05702466c543b135d56fb7e15a79f
+nonebot-plugin-xducraft-keyword @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-keyword.git@aea8aafc7b1e1bc3e0c07a5e2f6521b3b7d4e750
+nonebot-plugin-xducraft-pig-bot @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-pig-bot.git@126b2ef5c9055b975bf54c5bdc20ae842d36fb0e
+nonebot-plugin-xducraft-mc-update @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-update.git@8be88f3f8e22a1ccf753ecc8f282b033372ecbf7
+nonebot-plugin-xducraft-bilibili @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-bilibili.git@092f871e211db70b90ca2d3b4987faf7cf8b8698
+nonebot-plugin-xducraft-invite @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-invite.git@6f8645224ac7b2f05866249910479992b387c82e
+nonebot-plugin-xducraft-anti-recall @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-anti-recall.git@a50fba94fe294b26621ee8a134d8f2dfd579fb1b
+nonebot-plugin-xducraft-wordcloud @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-wordcloud.git@d5fbc169a414a9aca1e63ed711008cbc39a90bf8
+nonebot-plugin-xducraft-mc-status @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-status.git@f8654908344e647750c36a648ac2a13b4ff83af0
+nonebot-plugin-xducraft-features @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-features.git@c1521dc8120b0db24e55757c23d739b42c7d1b0e
+nonebot-plugin-xducraft-admin @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-admin.git@c4bb68ee222d21df3a2ca1b4125382185896f48f
 nb-cli~=1.4.2
 nonebot2[fastapi]~=2.4.3

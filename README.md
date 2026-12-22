@@ -1,6 +1,6 @@
 # XDUCraft Bot
 
-本仓库提供安装清单与启动配置，用于运行包含网页管理面板的 QQ 机器人。机器人支持 Minecraft 服务器状态查询、群聊词云、消息反撤回与关键词回复等功能。如只需在现有的 NoneBot 2.4.x 项目中查询 Minecraft 服务器状态，请直接使用独立插件 [nonebot-plugin-xducraft-mc-status](https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-status)。
+本仓库提供安装清单与启动配置，用于运行包含网页管理面板的 QQ 机器人。机器人支持 Minecraft 服务器状态查询、群聊词云、消息反撤回与关键词回复等功能。如只需在现有的 NoneBot 2.4.x 项目中查询 Minecraft 服务器状态，请直接使用独立插件 [nonebot-plugin-xducraft-mc-status](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-status)。
 
 ## 准备工作
 
@@ -15,7 +15,7 @@
 
 Windows PowerShell：
 ```powershell
-git clone https://github.com/FlyingPig278/XDUCraft-bot.git
+git clone https://github.com/XDUCraft-Bot/XDUCraft-bot.git
 cd XDUCraft-bot
 py -3.13 -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -24,7 +24,7 @@ pip install -r requirements.txt
 
 Linux：
 ```bash
-git clone https://github.com/FlyingPig278/XDUCraft-bot.git
+git clone https://github.com/XDUCraft-Bot/XDUCraft-bot.git
 cd XDUCraft-bot
 python3.13 -m venv .venv
 source .venv/bin/activate
@@ -97,21 +97,21 @@ ws://127.0.0.1:8080/onebot/v11/ws
 
 | 功能 | 说明 |
 | :--- | :--- |
-| [核心配置](https://github.com/FlyingPig278/nonebot-plugin-xducraft-core) | 保存插件设置与全局、群级开关 |
-| [群内命令控制](https://github.com/FlyingPig278/nonebot-plugin-xducraft-features) | 支持群内通过 `/功能` 命令管理本群开关 |
-| [网页管理面板](https://github.com/FlyingPig278/nonebot-plugin-xducraft-admin) | 浏览器管理界面，内置前端文件，运行无需 Node.js |
-| [MC 服务器状态](https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-status) | 服务器状态探测与卡片渲染，群命令 `/mcs` |
-| [MC 更新推送](https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-update) | Minecraft 版本更新检测与推送 |
-| [B 站订阅](https://github.com/FlyingPig278/nonebot-plugin-xducraft-bilibili) | 按群订阅 UP 主的投稿和直播，推送视频卡片或开播链接 |
-| [猪猪图库与推送](https://github.com/FlyingPig278/nonebot-plugin-xducraft-pig-bot) | PigHub 图库查询与定时推送 |
-| [表情回应](https://github.com/FlyingPig278/nonebot-plugin-xducraft-reaction) | 自动回应、引用回复 `#关键词` 贴表情或 `#-关键词` 取消、查询与管理全局表情库 |
-| [群聊词云](https://github.com/FlyingPig278/nonebot-plugin-xducraft-wordcloud) | 群聊消息分词与每日词云图片生成 |
-| [消息反撤回](https://github.com/FlyingPig278/nonebot-plugin-xducraft-anti-recall) | 群消息撤回监听与私聊回查 |
-| [关键词回复与欢迎](https://github.com/FlyingPig278/nonebot-plugin-xducraft-keyword) | 群关键词自动回复与新人入群欢迎语 |
-| [邀请码自助领取](https://github.com/FlyingPig278/nonebot-plugin-xducraft-invite) | 服务器白名单邀请码生成与私聊分发 |
-| [自动同意好友](https://github.com/FlyingPig278/nonebot-plugin-xducraft-auto-friend) | 校验群成员身份并自动同意好友申请 |
+| [核心配置](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core) | 保存插件设置与全局、群级开关 |
+| [群内命令控制](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-features) | 支持群内通过 `/功能` 命令管理本群开关 |
+| [网页管理面板](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-admin) | 浏览器管理界面，内置前端文件，运行无需 Node.js |
+| [MC 服务器状态](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-status) | 服务器状态探测与卡片渲染，群命令 `/mcs` |
+| [MC 更新推送](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-update) | Minecraft 版本更新检测与推送 |
+| [B 站订阅](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-bilibili) | 按群订阅 UP 主的投稿和直播，推送视频卡片或开播链接 |
+| [猪猪图库与推送](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-pig-bot) | PigHub 图库查询与定时推送 |
+| [表情回应](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-reaction) | 自动回应、引用回复 `#关键词` 贴表情或 `#-关键词` 取消、查询与管理全局表情库 |
+| [群聊词云](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-wordcloud) | 群聊消息分词与每日词云图片生成 |
+| [消息反撤回](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-anti-recall) | 群消息撤回监听与私聊回查 |
+| [关键词回复与欢迎](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-keyword) | 群关键词自动回复与新人入群欢迎语 |
+| [邀请码自助领取](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-invite) | 服务器白名单邀请码生成与私聊分发 |
+| [自动同意好友](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-auto-friend) | 校验群成员身份并自动同意好友申请 |
 
-如果选择不运行网页管理面板（设置 `WEB_ADMIN_ENABLED=false`），可以通过 Core 提供的 Python 接口配置开关，调用方式请参考 [nonebot-plugin-xducraft-core 不使用网页时启用插件](https://github.com/FlyingPig278/nonebot-plugin-xducraft-core#不使用网页时启用插件)。
+如果选择不运行网页管理面板（设置 `WEB_ADMIN_ENABLED=false`），可以通过 Core 提供的 Python 接口配置开关，调用方式请参考 [nonebot-plugin-xducraft-core 不使用网页时启用插件](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core#不使用网页时启用插件)。
 
 ## 可选流程与开发者指南
 
@@ -191,5 +191,5 @@ pytest
 本仓库代码基于 [MIT License](LICENSE) 开源。
 
 各插件使用的第三方资源归原作者所有，具体授权条款与署名见对应插件仓库的说明文件：
-- MC 状态相关素材：[MC 状态插件 NOTICE](https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-status/blob/main/NOTICE)
-- 词云字体文件：[词云插件 NOTICE](https://github.com/FlyingPig278/nonebot-plugin-xducraft-wordcloud/blob/main/NOTICE)
+- MC 状态相关素材：[MC 状态插件 NOTICE](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-status/blob/main/NOTICE)
+- 词云字体文件：[词云插件 NOTICE](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-wordcloud/blob/main/NOTICE)
