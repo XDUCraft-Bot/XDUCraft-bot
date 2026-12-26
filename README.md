@@ -7,7 +7,7 @@
 运行前需要准备好以下环境：
 - Python 3.13
 - Git
-- NapCat（QQ 协议端，推荐与机器人运行在同一台机器上）
+- Snowluma（QQ 协议端，推荐与机器人运行在同一台机器上）
 
 ## 安装与配置
 
@@ -66,17 +66,17 @@ nb run
 
 数据默认保存在操作系统的用户数据目录下。如果需要指定数据存储路径，可以在启动前设置环境变量 `XDUCRAFT_DATA_DIR`。
 
-## NapCat 接入与首次使用
+## Snowluma 接入与首次使用
 
-### 1. 配置 NapCat 反向 WebSocket
+### 1. 配置 Snowluma 反向 WebSocket
 
-在同一台机器上运行 NapCat 并登录机器人的 QQ 账号。在 NapCat 的网络配置中添加 OneBot v11 反向 WebSocket 地址：
+在同一台机器上运行 Snowluma 并登录机器人的 QQ 账号。在 Snowluma 的网络配置中添加 OneBot v11 反向 WebSocket 地址：
 
 ```
 ws://127.0.0.1:8080/onebot/v11/ws
 ```
 
-如果 NapCat 配置了访问密钥（Token），需要在 `.env` 中添加 `ONEBOT_ACCESS_TOKEN=你的Token` 保持两端一致。NapCat 自身的 WebUI 端口与机器人的管理面板端口（默认 8765）互相独立。机器人连接成功后会自动同步群列表，不需要在配置文件中填写机器人自身的 QQ 号。
+如果 Snowluma 配置了访问密钥（Token），需要在 `.env` 中添加 `ONEBOT_ACCESS_TOKEN=你的Token` 保持两端一致。Snowluma 自身的 WebUI 端口与机器人的管理面板端口（默认 8765）互相独立。机器人连接成功后会自动同步群列表，不需要在配置文件中填写机器人自身的 QQ 号。
 
 ### 2. 在网页管理面板中启用功能
 
@@ -85,7 +85,7 @@ ws://127.0.0.1:8080/onebot/v11/ws
 首次配置步骤如下：
 1. 打开浏览器访问 `http://127.0.0.1:8765`，输入设置的 `WEB_ADMIN_PASSWORD` 登录。
 2. 点击进入“插件”页面。所有业务插件初次加载时默认处于关闭状态。找到“MC 服务器状态”，开启其全局总开关。全局总开关开启后，群级开关才能生效。
-3. 点击进入“群聊”页面，在列表中选择目标群聊。若群列表显示“尚未获取群聊，请连接 QQ 后刷新”，请检查 NapCat 的登录状态和反向 WebSocket 连接。
+3. 点击进入“群聊”页面，在列表中选择目标群聊。若群列表显示“尚未获取群聊，请连接 QQ 后刷新”，请检查 Snowluma 的登录状态和反向 WebSocket 连接。
 4. 在群聊详情页中开启“MC 服务器状态”群开关，并在该插件的群配置中填入 Minecraft 服务器地址，点击保存。
 5. 在对应的 QQ 群内发送 `/mcs`，机器人将探测服务器并发送状态信息卡片。
 
@@ -116,6 +116,7 @@ ws://127.0.0.1:8080/onebot/v11/ws
 
 如果选择不运行网页管理面板（设置 `WEB_ADMIN_ENABLED=false`），可以通过 Core 提供的 Python 接口配置开关，调用方式请参考 [nonebot-plugin-xducraft-core 不使用网页时启用插件](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-core#不使用网页时启用插件)。
 
+脚本从 `origin/master` 读取固定版本，只为需要更新的插件构建安装包。准备成功才会重启 NoneBot，并检查插件加载及原本在线的 QQ 是否重连。管理面板端口有时要等约一分钟才能重新使用。Snowluma 和 Yunzai 继续运行。失败时脚本尝试恢复旧代码和 Python 环境，停机时的数据备份可在 `data/backups/update-*/data.tar.gz` 找到。
 ## 可选流程与开发者指南
 
 <details>
