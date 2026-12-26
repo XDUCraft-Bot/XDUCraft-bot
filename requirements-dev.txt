@@ -13,5 +13,6 @@ nonebot2[fastapi]~=2.4.3
 -e ../nonebot-plugin-xducraft-anti-recall[dev]
 -e ../nonebot-plugin-xducraft-wordcloud[dev]
 -e ../nonebot-plugin-xducraft-mc-status[dev]
+-e ../nonebot-plugin-xducraft-schedule[dev]
 -e ../nonebot-plugin-xducraft-features[dev]
 -e ../nonebot-plugin-xducraft-admin[dev]

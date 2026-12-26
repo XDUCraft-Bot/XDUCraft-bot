@@ -31,6 +31,8 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+如需课程表图片，请用运行机器人的账号在已激活的虚拟环境执行 `python -m playwright install chromium`。Ubuntu 首次安装可使用 `python -m playwright install --with-deps chromium` 一并安装系统依赖。未安装浏览器时课程表使用文字回复。
+
 ### 2. 基础配置文件
 
 在项目根目录下创建 `.env` 文件，填入基础运行配置：
@@ -101,6 +103,7 @@ ws://127.0.0.1:8080/onebot/v11/ws
 | [群内命令控制](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-features) | 支持群内通过 `/功能` 命令管理本群开关 |
 | [网页管理面板](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-admin) | 浏览器管理界面，内置前端文件，运行无需 Node.js |
 | [MC 服务器状态](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-status) | 服务器状态探测与卡片渲染，群命令 `/mcs` |
+| [课程表](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-schedule) | `/群课表` 查看群友上课状态，私聊 `/导入课表` 上传 ICS 或原生 JSON |
 | [MC 更新推送](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-update) | Minecraft 版本更新检测与推送 |
 | [B 站订阅](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-bilibili) | 按群订阅 UP 主的投稿和直播，推送视频卡片或开播链接 |
 | [猪猪图库与推送](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-pig-bot) | PigHub 图库查询与定时推送 |
@@ -193,3 +196,4 @@ pytest
 各插件使用的第三方资源归原作者所有，具体授权条款与署名见对应插件仓库的说明文件：
 - MC 状态相关素材：[MC 状态插件 NOTICE](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-status/blob/main/NOTICE)
 - 词云字体文件：[词云插件 NOTICE](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-wordcloud/blob/main/NOTICE)
+- 课程表插件单独采用 GPL-3.0-only，模板与字体授权见[课程表第三方声明](https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-schedule/blob/main/THIRD_PARTY_NOTICES.md)。

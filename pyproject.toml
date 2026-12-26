@@ -21,6 +21,7 @@ plugins = [
     "xducraft_anti_recall",
     "xducraft_wordcloud",
     "xducraft_mc_status",
+    "xducraft_schedule",
     "xducraft_features",
     "xducraft_admin",
 ]
