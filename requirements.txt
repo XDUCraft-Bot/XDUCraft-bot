@@ -10,7 +10,7 @@ nonebot-plugin-xducraft-invite @ git+https://github.com/XDUCraft-Bot/nonebot-plu
 nonebot-plugin-xducraft-anti-recall @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-anti-recall.git@a50fba94fe294b26621ee8a134d8f2dfd579fb1b
 nonebot-plugin-xducraft-wordcloud @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-wordcloud.git@d5fbc169a414a9aca1e63ed711008cbc39a90bf8
 nonebot-plugin-xducraft-mc-status @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-mc-status.git@f8654908344e647750c36a648ac2a13b4ff83af0
-nonebot-plugin-xducraft-schedule @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-schedule.git@956a483bff06260a35fbb5be77bca4fcea3163b4
+nonebot-plugin-xducraft-schedule @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-schedule.git@9e61171e92d1c2cc8163bc72af8119fb72dfdebb
 nonebot-plugin-xducraft-features @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-features.git@c1521dc8120b0db24e55757c23d739b42c7d1b0e
 nonebot-plugin-xducraft-admin @ git+https://github.com/XDUCraft-Bot/nonebot-plugin-xducraft-admin.git@c4bb68ee222d21df3a2ca1b4125382185896f48f
 nb-cli~=1.4.2
